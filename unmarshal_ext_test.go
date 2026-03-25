@@ -4,8 +4,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/shamaton/msgpack/v3"
-	"github.com/shamaton/msgpack/v3/def"
+	"github.com/shamaton/msgpack/v2"
+	"github.com/shamaton/msgpack/v2/def"
 )
 
 func TestUnmarshalTruncatedTimestampExtReturnsTooShort(t *testing.T) {

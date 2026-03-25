@@ -26,7 +26,7 @@ To keep the old behavior, use `SetDecodedTimeAsLocal()`.
 Current version is **msgpack/v3**.
 
 ```sh
-go get -u github.com/shamaton/msgpack/v3
+go get -u github.com/shamaton/msgpack/v2
 ```
 
 ### Upgrading from v2
@@ -40,7 +40,7 @@ To keep the v2 behavior, use `msgpack.SetDecodedTimeAsLocal()` after upgrading.
 package main
 
 import (
-  "github.com/shamaton/msgpack/v3"
+  "github.com/shamaton/msgpack/v2"
   "net/http"
 )
 

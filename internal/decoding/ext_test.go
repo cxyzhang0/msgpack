@@ -4,9 +4,9 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/shamaton/msgpack/v3/def"
-	tu "github.com/shamaton/msgpack/v3/internal/common/testutil"
-	"github.com/shamaton/msgpack/v3/time"
+	"github.com/shamaton/msgpack/v2/def"
+	tu "github.com/shamaton/msgpack/v2/internal/common/testutil"
+	"github.com/shamaton/msgpack/v2/time"
 )
 
 func Test_AddExtDecoder(t *testing.T) {

@@ -1,3 +1,3 @@
-module github.com/shamaton/msgpack/v3
+module github.com/shamaton/msgpack/v2
 
 go 1.26.1

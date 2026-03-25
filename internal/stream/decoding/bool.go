@@ -3,7 +3,7 @@ package decoding
 import (
 	"reflect"
 
-	"github.com/shamaton/msgpack/v3/def"
+	"github.com/shamaton/msgpack/v2/def"
 )
 
 func (d *decoder) asBool(k reflect.Kind) (bool, error) {

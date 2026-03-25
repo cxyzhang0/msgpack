@@ -4,7 +4,7 @@ import (
 	"math"
 	"reflect"
 
-	"github.com/shamaton/msgpack/v3/def"
+	"github.com/shamaton/msgpack/v2/def"
 )
 
 func (e *encoder) writeMapLength(l int) error {
